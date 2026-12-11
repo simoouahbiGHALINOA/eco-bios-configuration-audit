@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-bios-configuration-audit",
+  "iv": "Lu_oyI5WJlo7e4hb",
+  "authTag": "j4vCMVldqtnZ-p0fU6zM-g",
+  "ciphertext": "PsfQRSuCSi_BMcQDyBTrSZjq7uU6-oZWH4LMG0ouwH74EBSuy2WqHR_of-l9o51L51QlxdpBQNR7OBm_2h1p-ptO6rYiVgi128FFTH6xJ2pOAV9N8taUZduo3IH-wTFD-3_afgI0IhNOSHbmMy7nzCefYETIdqgZC9BeUvBCmFF4rZnH5p-5SsXKmKDaILZx71ooNivSnpBxKUAZ1PtgrjJrfflom1i3hLmS0ahg1OeGnrodm2G6tM6Rq1ieAq13fpyjmtY0rY-mFpdXUqDuuBQwr77FkuezheiosHKVicr5VQbnjMxln1q7hymLDxy3YdToK5EfVvydKCOX6BFb6_wkAG4VOKFAQ-NaFYC6haazSReyzgG4Q2yQ5SZKL9779DtGLb6LXfUuHodrrZMOXc1Nh44QncKWYH_3KsYIQudYR3aKodiFf9ivD6S8_XnAeHQGxuDiihgDYQbfF7ClSmCO7wroOZ5f3ubTn1nGHp-Wcgsghntx2qQsOAJFzsRN7a5ZWeLrfvWWc0uoMrKwH3QU13U4UqUWzOB9T4l9R29h8m0oDMVSLKkHZ9Ti4kcdf36M4RREtx5sR6BqVqfT1NiY8rbv3JXHBK4_0um1m8y839e2-jMnTwbQj8NwUYy6xT934Ao2cre6gjRuY-KfMHcYw6K2sX3tg9h4veE0hTlg0zO_cNp3lyda4JyXaZXo1YxGXvcBMZq1PRXIQPD567Dm0QyyIX3K3KAvdJK1Mp4jRL7HmikcZDHKkhBeNoAd38WzNRZEx97X7g",
+  "encryptedAt": "2026-12-11T05:24:16.772Z"
+}
