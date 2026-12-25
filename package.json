@@ -1,5 +1,5 @@
 {
-  "name": "eco-bios-configuration-audit",
+  "name": "@eco/bios-configuration-audit",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
